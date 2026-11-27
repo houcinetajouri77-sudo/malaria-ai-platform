@@ -1,0 +1,16 @@
+# Python & Notebooks
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Fichiers lourds, datasets privés et poids de modèles
+artifacts/
+storage/
+*.pth
+*.pt
+*.zip
+*.tar.gz
